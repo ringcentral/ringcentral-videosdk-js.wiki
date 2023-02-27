@@ -1,4 +1,4 @@
-### 0.8.0
+#### 0.8.0
 - Enhancements to existing features
   - Support Guest login
   - Live transcription Bug fixing
