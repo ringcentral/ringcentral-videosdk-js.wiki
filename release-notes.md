@@ -1,5 +1,3 @@
-## release notes
-
 ### 0.8.0
 - Enhancements to existing features
   - Support Guest login
