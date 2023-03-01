@@ -1,5 +1,4 @@
-#### 0.8.1
-- Interface optimization: `meetingController.getMeetingInfo()`
+## release notes
 
 #### 0.8.0
 - Enhancements to existing features
