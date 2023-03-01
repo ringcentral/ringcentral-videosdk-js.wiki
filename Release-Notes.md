@@ -1,3 +1,6 @@
+#### 0.8.1
+- Interface optimization: `meetingController.getMeetingInfo()`
+
 #### 0.8.0
 - Enhancements to existing features
   - Support Guest login
