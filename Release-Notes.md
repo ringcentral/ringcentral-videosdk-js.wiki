@@ -2,6 +2,7 @@
 
 #### 0.8.2
 - Remove mock.js dependence
+- Fix some bugs
   
 #### 0.8.1
 - Interface optimization: `meetingController.getMeetingInfo()`
