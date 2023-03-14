@@ -1,5 +1,11 @@
 ## release notes
 
+#### 0.8.4
+- Some interface optimization
+
+#### 0.8.3
+- Interface optimization: `meetingController.getMeetingInfo()`
+  
 #### 0.8.2
 - Remove mock.js dependence
 - Fix some bugs
