@@ -1,5 +1,10 @@
 ## release notes
 
+#### 0.10.0
+- Support new interfaces
+  - LiveTransctiptionController.search() 
+  - UserController.callOut(countryCode: number, phone: string) 
+
 #### 0.9.0
 - Some interface optimization
 
