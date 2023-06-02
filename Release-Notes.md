@@ -2,7 +2,7 @@
 
 #### 0.11.0
 - Support new interfaces
-  - VideoController.switchVirtualBackground(type: 'blur', blurNumber: integer)
+  - VideoController.switchVirtualBackground(type: 'blur', config: number)
   - VideoController.disableVirtualBackground()
   - RcvEngien.requestDevicesPermissions(constraints: MediaStreamConstraints)
 - Fix some bugs
