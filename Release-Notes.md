@@ -1,5 +1,11 @@
 ## release notes
 
+#### 0.11.3
+- Support new interfaces
+  - UserController.isCalloutAllowed()
+- Add new events
+  - UserEvent 'local-dial-state-changed'
+  
 #### 0.11.0
 - Support new interfaces
   - VideoController.switchVirtualBackground(type: 'blur', config: number)
