@@ -1,5 +1,10 @@
 ## release notes
 
+#### 0.12.0
+- Integrated segment
+- Support static image as VBG
+  - VideoController.switchVirtualBackground(type: 'image', vbgImageBase64/imageUrlFromSameOrigin: string) 
+
 #### 0.11.3
 - Support new interfaces
   - UserController.isCalloutAllowed()
