@@ -1,5 +1,13 @@
 ## release notes
 
+#### 0.13.0
+
+We have made great performance improvements for the VBG feature！
+Please do upgrade and try it. 
+- Support new interfaces
+  - VideoDeviceManager.switchVirtualBackground('blur')
+  - VideoDeviceManager.switchVirtualBackground('image', imageString)
+  - VideoDeviceManager.disableVirtualBackground()
 #### 0.12.0
 - Integrated segment
 - Support static image as VBG
