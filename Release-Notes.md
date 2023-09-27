@@ -1,5 +1,10 @@
 ## release notes
 
+#### 0.15.0
+- Fix some bug
+- Upgrade HTTP library
+- Upgrade E2EE library
+
 #### 0.14.0
 - Fix some bug
 - Participant Model changes
