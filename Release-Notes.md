@@ -1,5 +1,9 @@
 ## release notes
 
+#### 0.15.1
+- Improvement
+  - Split E2EE&VBG modules and load on demand
+
 #### 0.15.0
 - Fix some bug
 - Upgrade HTTP library
